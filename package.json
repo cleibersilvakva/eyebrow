@@ -1,0 +1,12 @@
+{
+  "name": "eyebrow",
+  "version": "1.0.0",
+  "description": "Virtual notch for Linux — media info overlay",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^42.0.1"
+  }
+}
